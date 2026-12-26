@@ -2,4 +2,4 @@
 213123231231313131`3
 
 
-<s>Requires AutoHotkey v2.0</s>
+<h1>Requires AutoHotkey v2.0<h1>
